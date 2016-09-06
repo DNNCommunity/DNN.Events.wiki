@@ -6,9 +6,10 @@ Language detection works differently for users who are logged in or not:
 * **Not logged in** - DNN will by default check the browser language, which is often set to en-US by default. Enable Browser Language Detection can be found in the Language Settings dialogue in Admin/Languages in DNN 5.x. Other than that it will use the portal default settings set in Admin/Languages.  
 
 * **Logged in** - it uses the languages set in the users profile - User Settings/Manage Profile  
+  
+  
 
-
-The way to set this up correctly is to:  
+**The way to set this up correctly is to:**  
 
   1. Install Language  
 
@@ -22,5 +23,6 @@ The way to set this up correctly is to:
 
   3. Configure your Users
 
-    * For each user (and this is best done when you first set up the site, because they pick up the default you just specified in the Site Settings), change the Preferred Locale in the Manage Profile section of their user profile.
+    * For each user (and this is best done when you first set up the site, because they pick up the default you just specified in the Site Settings), change the Preferred Locale in the Manage Profile section of their user profile.  
+
 Dates should now display in the correct format. For the UK (and I'm sure for other counries as well), it will also show weeks starting on a Monday rather than a Sunday which is the norm in the US.
