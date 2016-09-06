@@ -1,4 +1,4 @@
 # Frequently Asked Questions  
 
-[[Date Format|Date Format-ref]]  
+[[Date Format|Date Format]]  
 
