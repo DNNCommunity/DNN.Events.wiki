@@ -1,5 +1,3 @@
-# Frequently Asked Questions  
-
 [Date Format](https://github.com/DNNCommunity/DNN.Events/wiki/Frequently-Asked-Questions#date-format)
 
 ## Date Format  
