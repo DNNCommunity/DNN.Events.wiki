@@ -1,4 +1,4 @@
-[[Description of the Events Module Settings]]
+[[Description of the Events Module Settings]]  
 [[Date Format]]  
 
 Display Event dates without time
