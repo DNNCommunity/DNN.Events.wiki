@@ -9,7 +9,7 @@ Language detection works differently for users who are logged in or not:
   
   
 
-**The way to set this up correctly is to:**  
+*The way to set this up correctly is to:*  
 
   1. Install Language  
 
