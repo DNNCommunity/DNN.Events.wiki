@@ -1,6 +1,6 @@
 # Frequently Asked Questions  
 
-[Date Format](Date Format)
+[Date Format](https://github.com/DNNCommunity/DNN.Events/wiki/Frequently-Asked-Questions#date-format)
 
 ## Date Format  
 One of the most commonly asked questions on this forum is __how to get the date format to be something other than mm/dd/yy.__  
