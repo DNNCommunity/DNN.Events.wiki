@@ -1,4 +1,3 @@
-## Date Format  
 One of the most commonly asked questions on this forum is __how to get the date format to be something other than mm/dd/yy.__  
  
 It should be noted that this is not controlled by the Events Module. The module formats dates using standard date strings which present date according the Culture or Language specified in the user or portal settings. Therefore the module can be presented to users in multiple languages with dates being presented as appropriate for all users.
