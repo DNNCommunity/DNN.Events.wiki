@@ -7,7 +7,7 @@
 [[Select Category via URL|Select Category via URL]]  
 [[Select Start Date via URL|Select Start Date via URL]]  
 [[How to use RSS in the Events Module|RSS in the Events module]]  
-[[iCal support]]  
+[[iCal support|iCal support]]  
 [[Upcoming Events View]]  
 [[How to use the Repeater view]]  
 [[Video Tutorials]]  
