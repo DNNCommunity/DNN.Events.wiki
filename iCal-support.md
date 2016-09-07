@@ -12,7 +12,6 @@ The export of single/recurring events is achieved by clicking the appropriate li
 ### Whole Module  
 
 ![Whole Module](Module.png)
-![Whole Module](Module)  
 
 The module settings show the basic url that is used to generate the whole module .ics. You can also turn on the iCal icon on the icon bar for easy access to this url for your users. The url can be used within applications such as MS Outlook or Google Calendars to 'subscribe' these applications to your DNN based calendar. Please look at the documentation for those applications on how to set up subscriptions.
 
