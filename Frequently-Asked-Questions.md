@@ -14,6 +14,6 @@
 [[How to open a Location URL in a new page|Open Location URL]]  
 [[Templates and where they are used|The use of Templates]]  
 [[Tokens to be used in Templates|Tokens to be used in templates]]  
-[[Daylight Saving Time]]  
+[[Daylight Saving Time|Daylight Saving Time]]  
 [[Same events on two pages]]  
 [[Install module for Development]]  
