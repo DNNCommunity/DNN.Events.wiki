@@ -6,7 +6,6 @@ The module supports two main means of exporting events. Single/recurring event a
 
 ### Single/Recurring Event
 
-![](http://download-codeplex.sec.s-msft.com/Download?ProjectName=dnnevents&DownloadId=240472)
 
 The export of single/recurring events is achieved by clicking the appropriate link on the event detail page. A .ics file will be generated which can then be opened by MS Outlook, or imported into other applications supporting RFC5545 such as Google Calendar.  
 
