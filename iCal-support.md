@@ -28,4 +28,4 @@ You can also use the following parameters in the url:
 
 `invoegen image`  
 
-See the [[Description of the Events Module Settings]] for details on these settings.
+See the [[Description of the Events Module Settings|Events Module Settings]] for details on these settings.
