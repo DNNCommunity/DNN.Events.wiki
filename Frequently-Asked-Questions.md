@@ -1,5 +1,5 @@
 [[Description of the Events Module Settings|Events Module Settings]]  
-[[Date Format]]  
+[[Date Format|Date Format]]  
 [[Event dates without time]]  
 [[Event details in place or not]]  
 [[Purge Old Events]]  
