@@ -13,7 +13,7 @@
 [[Video Tutorials|Video Tutorials]]  
 [[How to open a Location URL in a new page|Open Location URL]]  
 [[Templates and where they are used|The use of Templates]]  
-[[Tokens to be used in templates]]  
+[[Tokens to be used in Templates|Tokens to be used in templates]]  
 [[Daylight Saving Time]]  
 [[Same events on two pages]]  
 [[Install module for Development]]  
