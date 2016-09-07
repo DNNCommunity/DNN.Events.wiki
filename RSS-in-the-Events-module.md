@@ -6,7 +6,7 @@ Ticking the check box enables the RSS icon in the module **Icon Bar**. It doesn'
 
 The feed includes **Title/Description/Image/Location/Category/Priority** in the main feed. The Title and Description are customisable through the modules templating capability. Category, Location and Priority (not Normal Priority) are also added as feed Categories, so your feed reader should be able to filter by them.
 
-You can also supply parameters via the URL. You can subselect by:  
+You can also supply **parameters** via the URL. You can subselect by:  
 * DaysBefore - Number of days before today
 * DaysAfter - Number of days after today
 * CategoryName - Name of category
@@ -21,4 +21,4 @@ You can also supply parameters via the URL. You can subselect by:
 * MaxNumber - Number of events  
 
 Consequently you can now use a URL such as 
-*‘…/400/DesktopModules/Events/EventRSS.aspx?mid=398&tabid=36&LocationName=Test&DaysBefore=100'* to select events occurring at the 'Test' location in the last 100 Days.
+*‘…/400/DesktopModules/Events/EventRSS.aspx?mid=398&tabid=36&LocationName=Test&DaysBefore=100'* to select events occurring at the **'Test' location** in the last 100 Days.
