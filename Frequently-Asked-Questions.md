@@ -10,7 +10,7 @@
 [[iCal support|iCal support]]  
 [[Creating an upcoming Events View|Upcoming Events View]]  
 [[How to use the Repeater view|Repeater view]]  
-[[Video Tutorials]]  
+[[Video Tutorials|Video Tutorials]]  
 [[Location URL in a new page]]  
 [[Templates and where they are used]]  
 [[Tokens to be used in templates]]  
