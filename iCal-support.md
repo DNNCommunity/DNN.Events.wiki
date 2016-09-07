@@ -24,4 +24,8 @@ You can also use the following parameters in the url:
 * DaysAfter - The number of days after the current date to include in the export. Overrides the equivalent module setting.
 * Calname - The name that should be used in the calendar (X-WR-CALNAME). Overrides the module title which is used when 'Include Calname in .ics' is enabled in module settings.  
 
-## Settings
+## Settings  
+
+`invoegen image`  
+
+See the [[Description of the Events Module Settings]] for details on these settings.
