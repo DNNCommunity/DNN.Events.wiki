@@ -1,7 +1,7 @@
 [[Description of the Events Module Settings|Events Module Settings]]  
 [[Date Format|Date Format]]  
 [[Display event dates without time|Event dates without time]]  
-[[Event details in place or not]]  
+[[Display event details in place or not|Event details in place or not]]  
 [[Purge Old Events]]  
 [[Custom Event Themes]]  
 [[Select Category via URL]]  
