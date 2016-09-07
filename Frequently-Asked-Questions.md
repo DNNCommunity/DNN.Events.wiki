@@ -2,7 +2,7 @@
 [[Date Format|Date Format]]  
 [[Display event dates without time|Event dates without time]]  
 [[Display event details in place or not|Event details in place or not]]  
-[[Purge Old Events]]  
+[[Purge old events|Purge Old Events]]  
 [[Custom Event Themes]]  
 [[Select Category via URL]]  
 [[Select Start Date via URL]]  
