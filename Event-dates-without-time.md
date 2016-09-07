@@ -4,4 +4,4 @@ It depends where you want to change the format. All changes are made in the temp
 * In list/day views, edit the List//Day Start/End Date Formats - use 'd' instead of 'g' to show the date
 * In other views you can change [event:startdate] to [event:startdate|d]  
 
-Look here for date format strings - MSDN
+Look here for date format strings - [MSDN](https://msdn.microsoft.com/en-us/library/97x6twsz.aspx)
