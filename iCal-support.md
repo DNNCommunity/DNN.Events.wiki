@@ -25,7 +25,7 @@ You can also use the following parameters in the url:
 
 ## Settings  
 
-`invoegen image`  
+![Settings](Calendar Export Settings.png) 
 
 See the [[Description of the Events Module Settings|Events Module Settings]] for details on these settings.  
 
