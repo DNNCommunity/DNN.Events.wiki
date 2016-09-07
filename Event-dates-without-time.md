@@ -1,4 +1,4 @@
-*Is it possible to format the DateTime of the Start & End Dates of the Events Module?*  
+**Is it possible to format the DateTime of the Start & End Dates of the Events Module?**  
 
 It depends where you want to change the format. All changes are made in the templates section of the module settings:  
 
