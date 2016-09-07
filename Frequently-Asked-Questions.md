@@ -3,7 +3,7 @@
 [[Display event dates without time|Event dates without time]]  
 [[Display event details in place or not|Event details in place or not]]  
 [[Purge old events|Purge Old Events]]  
-[[Custom Event Themes]]  
+[[Creating Custom Event themes|Custom Event Themes]]  
 [[Select Category via URL]]  
 [[Select Start Date via URL]]  
 [[RSS in the Events module]]  
