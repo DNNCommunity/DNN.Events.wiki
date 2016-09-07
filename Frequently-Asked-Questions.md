@@ -15,5 +15,5 @@
 [[Templates and where they are used|The use of Templates]]  
 [[Tokens to be used in Templates|Tokens to be used in templates]]  
 [[Daylight Saving Time|Daylight Saving Time]]  
-[[Same events on two pages]]  
+[[How do I show the same Events on two pages|Same events on two pages]]  
 [[Install module for Development]]  
