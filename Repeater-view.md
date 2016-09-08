@@ -23,3 +23,7 @@ Alternatively you can disable *'Repeater as Table'* and the repeater will simply
 * **Footer**  
 `</ul>`  
 `<div class="SubHead"> [event:repeaterfootertext]</div>`  
+
+Generates a view like this:  
+
+![Flow Repeater](Flow Repeater.png)
