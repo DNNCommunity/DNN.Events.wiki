@@ -112,7 +112,7 @@ Token|Description
 [event:repeaterzeroeventstext]|Localizable text for text (TokenListRptHeaderZeroEvents) to displayed when there are no events to be listed - Header template only
 [event:repeatertooltip]|Event tooltip when not using table layout - advanced users only. E.g. \<li [event:repeatertooltip]>\[event:title]\</li> Body template only.
 [event:repeaterfootertext]|Localizable footer text (TokenListRptFooter) - Footer template only
-IFZEROEVENTS. Used in format [IFZEROEVENTS]|[event:repeaterzeroeventstext[/IFZEROEVENTS] to include the text when there are no events - Header template only.
+IFZEROEVENTS. Used in format [IFZEROEVENTS] [event:repeaterzeroeventstext[/IFZEROEVENTS]|To include the text when there are no events - Header template only.
   	 
 **Only available in Social Groups**  
 
