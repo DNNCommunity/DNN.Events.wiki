@@ -3,7 +3,7 @@ In version 5.1.4, the Events module settings were re-organised to reduce clutter
 This page will describe all the groups of settings. Just click on the links below to get to the appropriate section:  
 
 * General  
-  * General Settings
+  * [General Settings](General Settings)  
   * Look & Feel Settings
   * Timezone Settings
 * Display  
