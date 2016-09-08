@@ -12,7 +12,7 @@ This page will describe all the groups of settings. Just click on the links belo
   * [Week View Settings](Week View Settings)  
   * [List View Settings](List View Settings)  
   * [Custom Fields Settings](Custom Fields Settings)  
-  * Tooltip Settings
+  * [Tooltip Settings](Tooltip Settings)  
   * Image Settings
 * Notification  
   * Event Email Settings
@@ -142,4 +142,15 @@ Version|Setting|Description
 Version|Setting|Description  
 -------|-------|-----------  
 4.0.1|Display Custom Field 1|Enables custom field 1. The text for labels and heading against custom fields can be set in the standard Admin/Languages dialogues.
-4.0.1|Display Custom Field 2|Enables custom field 2. The text for labels and heading against custom fields can be set in the standard Admin/Languages dialogues.
+4.0.1|Display Custom Field 2|Enables custom field 2. The text for labels and heading against custom fields can be set in the standard Admin/Languages dialogues.  
+
+### Tooltip Settings  
+
+![Tooltip Settings](Tooltip Settings.png)  
+
+Version|Setting|Description
+5.1.4|Display Month View Tooltip|Tooltip is displayed when hovering over event when 'Enable Month View cell Events' is enable, or when hovering over a day with events when it is disabled.
+5.1.4|Display Week View Tooltip|Tooltip is displayed when hovering over event.
+5.1.4|Display Day View Tooltip|Tooltip is displayed when hovering event row.
+5.1.4|Display List View Tooltip|Tooltip is displayed when hovering event row.
+5.0.3|Tooltip Length|Sets the maximum length of the tooltip.
