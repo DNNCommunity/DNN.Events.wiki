@@ -26,7 +26,7 @@ This page will describe all the groups of settings. Just click on the links belo
   * [SEO Settings](SEO Settings)  
   * [Sitemap Settings](Sitemap Settings)  
 * RSS, iCal & Social  
-  * RSS Settings
+  * [RSS Settings](RSS Settings)  
   * Calendar Export Settings
   * Social Integration Settings
 * Templates  
@@ -248,4 +248,18 @@ Version|Setting|Description
 5.2.0|Sitemap Priority|Sets the priority configured in the sitemap for each event.
 5.2.0|Days Before|Sets the number of days before the current day to include in the Sitemap.
 5.2.0|Days After|Sets the number of days after the current day to include in the Sitemap.  
+
+### RSS Settings ![rss](rss.png)  
+
+![RSS Settings](RSS Settings.png)  
+
+[Look here](http://www.dnnsoftware.com/Resources/Wiki/tabid/1409/Page/RSS-support-in-the-Events-Module) for more details on this feature.  
+
+Version|Setting|Description  
+-------|-------|-----------  
+5.0.1|Enable RSS|Enables the ![rss](rss.png) icon in the Icon Bar.
+5.0.1|Date to Use|Sets the date to be used as the Publish Date in the RSS feed. Options are - Last Updated, Creation Date or Event Date.
+5.0.1|Days to include|Specifies the number of days from today to include in the feed.
+5.0.1|Feed Title|Sets the title of the feed.
+5.0.1|Feed Description|Sets the description of the feed.  
 
