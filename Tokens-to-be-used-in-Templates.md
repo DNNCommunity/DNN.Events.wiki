@@ -81,28 +81,27 @@ Tokenname|Description
 [event:eventid]|ID of the event as recorded in the Events table
 [event:eventmoduleid]|ID of the module instance the event was created in
 [event:enrollmentdefaulturl]|Default URL of the custom/external enrollment page
-  	 
 **Only available in enrolment emails**
-[event:signupuserid 	Userid of user enrolled to an event
-[event:signupusername] 	Full name of user enrolled to an event
-[event:signupuserfirstname] 	First name of user enrolled to an event
-[event:signupuserlastname] 	Last name of user enrolled to an event
-[event:signupuseremail] 	Email of user enrolled to an event
-[event:signupuserstreet] 	Street of user enrolled to an event
-[event:signupuserpostalcode] 	Postal code of user enrolled to an event
-[event:signupusercity] 	City of user enrolled to an event
-[event:signupuserregion] 	Region of user enrolled to an event
-[event:signupusercountry] 	Country of user enrolled to an event
-[event:signupusercompany] 	Company of user enrolled to an event
-[event:signupuserjobtitle] 	Job title of user enrolled to an event
-[event:signupuserrefnumber] 	Reference number of user enrolled to an event
-[event:signupdatelabel] 	Label defined for start date in the resource file
-[event:signupdate|format] 	Start date formatted (optional) by the format string *
-[event:noenroleeslabel] 	Label of number of people enroled by this user
-[event:moderateurl] 	URL of the moderation page
+[event:signupuserid]|Userid of user enrolled to an event
+[event:signupusername]|Full name of user enrolled to an event
+[event:signupuserfirstname]|First name of user enrolled to an event
+[event:signupuserlastname]|Last name of user enrolled to an event
+[event:signupuseremail]|Email of user enrolled to an event
+[event:signupuserstreet]|Street of user enrolled to an event
+[event:signupuserpostalcode]|Postal code of user enrolled to an event
+[event:signupusercity]|City of user enrolled to an event
+[event:signupuserregion]|Region of user enrolled to an event
+[event:signupusercountry]|Country of user enrolled to an event
+[event:signupusercompany]|Company of user enrolled to an event
+[event:signupuserjobtitle]|Job title of user enrolled to an event
+[event:signupuserrefnumber]|Reference number of user enrolled to an event
+[event:signupdatelabel]|Label defined for start date in the resource file
+[event:signupdate|format]|Start date formatted (optional) by the format string *
+[event:noenroleeslabel]|Label of number of people enroled by this user
+[event:moderateurl]|URL of the moderation page
   	 
-Only available in List View Repeater Templates
-[event:repeaterheadertext] 	Localizable header text (TokenListRptHeader) - Header template only
+Only available in List View Repeater Templates  
+[event:repeaterheadertext]|Localizable header text (TokenListRptHeader) - Header template only
 [event:repeaterzeroeventstext] 	Localizable text for text (TokenListRptHeaderZeroEvents) to displayed when there are no events to be listed - Header template only
 [event:repeatertooltip] 	Event tooltip when not using table layout - advanced users only.
 E.g. <li [event:repeatertooltip]>[event:title]</li>
