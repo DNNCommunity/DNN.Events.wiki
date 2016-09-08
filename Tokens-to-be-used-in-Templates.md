@@ -180,4 +180,41 @@ Token|Description
 -----|-----------  
 BREAK|The token [BREAK] is used within the Detail View to denote where the template should break to display the following elements which are not tokenised: **Reminder controls, Enrollment controls, List of Enrollees**  
 
-This token can only be used three times. Any text placed before the first [BREAK] appears above all three elements. Any text after the third appears below the list of Enrollees, and above the control buttons.
+This token can only be used three times. Any text placed before the first [BREAK] appears above all three elements. Any text after the third appears below the list of Enrollees, and above the control buttons.  
+
+## Datetime formatting
+
+Format string that defines the text representation of a datetime.  
+
+Examples:
+**MM/dd/yyyy HH:mm:ss** : 12/31/2008 23:59:59
+**dddd d MMMM yyyy hh:mm:ss tt**  : Wednesday 31 December 2008 11:59:59 PM  
+
+Format specifier|Description|Example  
+----------------|-----------|-------  
+d|Day of the month as a number from 1 to 31|1
+dd|Day of the month as a number from 01 to 31|01
+ddd|Abbreviated name of the day|Mon
+dddd|Full name of the day|Monday
+M|Month as a number from 1 to 12|1
+MM|Month as a number from 01 to 12|01
+MMM|Abbreviated name of the month|Jan
+MMMM|Full name of the month|January
+yy|Year as a two-digit number|01
+yyy|Year as a four-digit number|2001
+t|Represents the first charactor of the AM/PM designator|A
+tt|Represents the AM/PM designator|AM
+h|Hour as a number from 1 to 11|1
+hh|Hour as a number from 01 to 11|01
+H|Hour as a number from 1 to 23|1
+HH|Hour as a number from 01 to 23|01
+m|Represents the minute as a number from 0 to 59|5
+mm|Represents the minute as a number from 00 to 59|05
+s|Represents the second as a number from 0 to 59|3
+ss|Represents the second as a number from 00 to 59|03
+f|Full date time pattern - Long date, short time|Thursday, April 10, 2008 6:30 AM
+F|Full date time pattern - Long date, long time|Thursday, April 10, 2008 6:30:00 AM
+g|General date time pattern - Short date, short time|4/10/2008 6:30 AM
+G|General date time pattern - Short date, long time|4/10/2008 6:30:00 AM
+
+Reference:[Date and Time Format Strings](https://msdn.microsoft.com/en-us/library/97x6twsz.aspx)
