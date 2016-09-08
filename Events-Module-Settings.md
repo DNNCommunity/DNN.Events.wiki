@@ -24,7 +24,7 @@ This page will describe all the groups of settings. Just click on the links belo
   * [SubCalendars Settings](SubCalendars Settings)  
 * SEO & Sitemap  
   * [SEO Settings](SEO Settings)  
-  * Sitemap Settings
+  * [Sitemap Settings](Sitemap Settings)  
 * RSS, iCal & Social  
   * RSS Settings
   * Calendar Export Settings
@@ -228,6 +228,15 @@ Version|Setting|Description
 3.3.8|Add/Remove Sub-Calendars|Move calendars from the Available to the Selected lists to set them as a sub-calendar.  
 
 ### SEO Settings  
+
+![SEO Settings](SEO Settings.png)  
+
+Version|Setting|Description
+-------|-------|-----------  
+5.2.0|Enable SEO|When enabled the page title and description of the Detail View are set using the relevant templates. Also the category and location are added to the page keyword list.
+5.2.0|Description Length|Sets the maximum length of the page description.  
+
+### Sidemap Settings  
 
 ![Sidemap Settings](Sidemap Settings.png)  
 
