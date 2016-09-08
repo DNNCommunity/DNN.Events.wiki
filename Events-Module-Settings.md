@@ -10,7 +10,7 @@ This page will describe all the groups of settings. Just click on the links belo
   * [Detail View Settings](Detail View Settings)  
   * [Month View Settings](Month View Settings)  
   * [Week View Settings](Week View Settings)  
-  * List View Settings
+  * [List View Settings](List View Settings)  
   * Custom Fields Settings
   * Tooltip Settings
   * Image Settings
