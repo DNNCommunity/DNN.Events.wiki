@@ -101,4 +101,5 @@ Version|Setting|Description
 4.0.1|Show Event Start Time in Title|Shows the event start time in the details displayed about the event in Month view.
 5.0.1|Event Day New Page|When 'Enable Month View Cell Events' is enabled, and this setting is ticked the Day view is opened in a new page with no other modules. Useful for small calendars on a home page, where there is no space to display the day view.
 5.1.4|Enable Selectable Day|Allows the day to be selectable in the Month View calendar
-5.0.1|Show Event Icons|Shows the following icons if appropriate. Priority - HighPrio.gif LowPrio.gif. Recurrence - Rec.gif. Enrollments - enroll.gif enrollfull.gif. Reminders - Bell.gif  
+5.0.1|Show Event Icons|Shows the following icons if appropriate. Priority - ![HighPrio](HighPrio.png) ![LowPrio](LowPrio.png). Recurrence - ![Rec.](Rec.png). Enrollments - ![enroll](enroll.png) ![enrollfull](enrollfull.png). Reminders - ![Bell](Bell.png)  
+
