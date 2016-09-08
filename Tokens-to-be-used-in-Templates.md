@@ -1,3 +1,7 @@
+
+
+## Tokens to be used in Templates
+
 Tokenname|Description  
 ---------|-----------  
 [event:title]|Event title and the sub calendar modulename when defined in settings
@@ -82,7 +86,7 @@ Tokenname|Description
 [event:eventmoduleid]|ID of the module instance the event was created in
 [event:enrollmentdefaulturl]|Default URL of the custom/external enrollment page  
 
-**Only available in enrolment emails**  
+### Only available in enrolment emails  
 
 Tokenname|Description  
 ---------|-----------  
@@ -104,7 +108,7 @@ Tokenname|Description
 [event:noenroleeslabel]|Label of number of people enroled by this user
 [event:moderateurl]|URL of the moderation page
   	 
-**Only available in List View Repeater Templates**  
+### Only available in List View Repeater Templates  
 
 Token|Description  
 -----|-----------  
@@ -114,7 +118,7 @@ Token|Description
 [event:repeaterfootertext]|Localizable footer text (TokenListRptFooter) - Footer template only
 IFZEROEVENTS. Used in format [IFZEROEVENTS] [event:repeaterzeroeventstext[/IFZEROEVENTS]|To include the text when there are no events - Header template only.
   	 
-**Only available in Social Groups**  
+### Only available in Social Groups  
 
 Token|Description  
 -----|-----------  
@@ -122,7 +126,7 @@ Token|Description
 [event:socialgrouprolename]|The name of the group
 [event:socialgrouproleid]|The ID of the group
   	 
-**Only available in User Profiles**  
+### Only available in User Profiles  
 
 Token|Description  
 -----|-----------  
@@ -217,4 +221,4 @@ F|Full date time pattern - Long date, long time|Thursday, April 10, 2008 6:30:00
 g|General date time pattern - Short date, short time|4/10/2008 6:30 AM
 G|General date time pattern - Short date, long time|4/10/2008 6:30:00 AM
 
-Reference:[Date and Time Format Strings](https://msdn.microsoft.com/en-us/library/97x6twsz.aspx)
+Reference: [Date and Time Format Strings](https://msdn.microsoft.com/en-us/library/97x6twsz.aspx)
