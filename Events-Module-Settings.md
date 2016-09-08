@@ -32,4 +32,7 @@ This page will describe all the groups of settings. Just click on the links belo
 * Templates  
   * Template Settings  
 
-General Settings
+### General Settings  
+
+![General Settings](General Settings.png)  
+
