@@ -5,13 +5,13 @@ The Events module currently supports calendar export using the iCal spec (.ics, 
 The module supports two main means of exporting events. Single/recurring event and whole module. Both of these options are always available.  
 
 ### Single/Recurring Event
-
+![Single or recurring event](Event.png)
 
 The export of single/recurring events is achieved by clicking the appropriate link on the event detail page. A .ics file will be generated which can then be opened by MS Outlook, or imported into other applications supporting RFC5545 such as Google Calendar.  
 
 ### Whole Module  
 
-`invoegen image`  
+![Whole Module](Module.png)
 
 The module settings show the basic url that is used to generate the whole module .ics. You can also turn on the iCal icon on the icon bar for easy access to this url for your users. The url can be used within applications such as MS Outlook or Google Calendars to 'subscribe' these applications to your DNN based calendar. Please look at the documentation for those applications on how to set up subscriptions.
 
@@ -25,7 +25,7 @@ You can also use the following parameters in the url:
 
 ## Settings  
 
-`invoegen image`  
+![Settings](Calendar Export Settings.png) 
 
 See the [[Description of the Events Module Settings|Events Module Settings]] for details on these settings.  
 
