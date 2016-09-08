@@ -140,7 +140,7 @@ The following tokens can be used to alter what is displayed based on options sto
 
 Token|Description|Example  
 -----|-----------|-------  
-ALLDAYEVENT|Includes the text specified within the token if the event is an All Day Event|[ALLDAYEVENT][event:startdate|D][/ALLDAYEVENT]
+ALLDAYEVENT|Includes the text specified within the token if the event is an All Day Event|[ALLDAYEVENT][event:startdate\|D][/ALLDAYEVENT]
 NOTALLDAYEVENT|Includes the text specified within the token if the event is not an All Day Event|[NOTALLDAYEVENT][event:startdate][/NOTALLDAYEVENT]
 DISPLAYENDDATE|Includes the text specified within the token if Display End Date is selected|[DISPLAYENDDATE][event:enddate][/DISPLAYENDDATE]
 DISPLAYCUSTOMFIELD1|Includes the text specified within the token if Custom Field 1 is enabled|[DISPLAYCUSTOMFIELD1][event:customfield1][/DISPLAYCUSTOMFIELD1]
