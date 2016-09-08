@@ -100,7 +100,7 @@ Tokenname|Description
 [event:signupuserjobtitle]|Job title of user enrolled to an event
 [event:signupuserrefnumber]|Reference number of user enrolled to an event
 [event:signupdatelabel]|Label defined for start date in the resource file
-[event:signupdate|format]|Start date formatted (optional) by the format string *
+[event:signupdateformat]|Start date formatted (optional) by the format string *
 [event:noenroleeslabel]|Label of number of people enroled by this user
 [event:moderateurl]|URL of the moderation page
   	 
@@ -110,11 +110,9 @@ Token|Description
 -----|-----------  
 [event:repeaterheadertext]|Localizable header text (TokenListRptHeader) - Header template only
 [event:repeaterzeroeventstext]|Localizable text for text (TokenListRptHeaderZeroEvents) to displayed when there are no events to be listed - Header template only
-[event:repeatertooltip]|Event tooltip when not using table layout - advanced users only.
-E.g. <li [event:repeatertooltip]>[event:title]</li>
-Body template only.
+[event:repeatertooltip]|Event tooltip when not using table layout - advanced users only. E.g. \<li [event:repeatertooltip]>\[event:title]\</li> Body template only.
 [event:repeaterfootertext]|Localizable footer text (TokenListRptFooter) - Footer template only
-IFZEROEVENTS 	Used in format [IFZEROEVENTS][event:repeaterzeroeventstext[/IFZEROEVENTS] to include the text when there are no events - Header template only.
+IFZEROEVENTS. Used in format [IFZEROEVENTS]|[event:repeaterzeroeventstext[/IFZEROEVENTS] to include the text when there are no events - Header template only.
   	 
 **Only available in Social Groups**  
 
@@ -133,5 +131,5 @@ Token|Description
 [event:socialuserdisplaynamelabel]|Localizable token for the display name label
 [event:socialuserdisplayname]|The user's displayname
   	 
-§ - These tokens are not available in Event Reminders when running in Medium Trust
-* - See section below for date formatting advice
+ *§ - These tokens are not available in Event Reminders when running in Medium Trust*  
+\* *- See section below for date formatting advice*
