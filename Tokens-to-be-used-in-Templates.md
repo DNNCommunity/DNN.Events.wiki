@@ -80,8 +80,12 @@ Tokenname|Description
 [event:editbutton]|Adds a button using the standard edit button image that links to the event edit page. The button is only visible to event editors, and only in standard display views (Month/Week/Day/List/Repeater) and tooltips.
 [event:eventid]|ID of the event as recorded in the Events table
 [event:eventmoduleid]|ID of the module instance the event was created in
-[event:enrollmentdefaulturl]|Default URL of the custom/external enrollment page
-**Only available in enrolment emails**
+[event:enrollmentdefaulturl]|Default URL of the custom/external enrollment page  
+
+**Only available in enrolment emails**  
+
+Tokenname|Description  
+---------|-----------  
 [event:signupuserid]|Userid of user enrolled to an event
 [event:signupusername]|Full name of user enrolled to an event
 [event:signupuserfirstname]|First name of user enrolled to an event
@@ -100,25 +104,34 @@ Tokenname|Description
 [event:noenroleeslabel]|Label of number of people enroled by this user
 [event:moderateurl]|URL of the moderation page
   	 
-Only available in List View Repeater Templates  
+**Only available in List View Repeater Templates**  
+
+Token|Description  
+-----|-----------  
 [event:repeaterheadertext]|Localizable header text (TokenListRptHeader) - Header template only
-[event:repeaterzeroeventstext] 	Localizable text for text (TokenListRptHeaderZeroEvents) to displayed when there are no events to be listed - Header template only
-[event:repeatertooltip] 	Event tooltip when not using table layout - advanced users only.
+[event:repeaterzeroeventstext]|Localizable text for text (TokenListRptHeaderZeroEvents) to displayed when there are no events to be listed - Header template only
+[event:repeatertooltip]|Event tooltip when not using table layout - advanced users only.
 E.g. <li [event:repeatertooltip]>[event:title]</li>
 Body template only.
-[event:repeaterfootertext] 	Localizable footer text (TokenListRptFooter) - Footer template only
+[event:repeaterfootertext]|Localizable footer text (TokenListRptFooter) - Footer template only
 IFZEROEVENTS 	Used in format [IFZEROEVENTS][event:repeaterzeroeventstext[/IFZEROEVENTS] to include the text when there are no events - Header template only.
   	 
-Only available in Social Groups
-[event:socialgrouprolenamelabel] 	Localizable token for the group name label
-[event:socialgrouprolename] 	The name of the group
-[event:socialgrouproleid] 	The ID of the group
+**Only available in Social Groups**  
+
+Token|Description  
+-----|-----------  
+[event:socialgrouprolenamelabel]|Localizable token for the group name label
+[event:socialgrouprolename]|The name of the group
+[event:socialgrouproleid]|The ID of the group
   	 
-Only available in User Profiles
-[event:socialuserusernamelabel] 	Localizable token for the user name label
-[event:socialuserusername] 	The user's username
-[event:socialuserdisplaynamelabel] 	Localizable token for the display name label
-[event:socialuserdisplayname] 	The user's displayname
+**Only available in User Profiles**  
+
+Token|Description  
+-----|-----------  
+[event:socialuserusernamelabel]|Localizable token for the user name label
+[event:socialuserusername]|The user's username
+[event:socialuserdisplaynamelabel]|Localizable token for the display name label
+[event:socialuserdisplayname]|The user's displayname
   	 
 § - These tokens are not available in Event Reminders when running in Medium Trust
 * - See section below for date formatting advice
