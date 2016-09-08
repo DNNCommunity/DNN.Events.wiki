@@ -19,7 +19,7 @@ This page will describe all the groups of settings. Just click on the links belo
   * [Reminder Settings](Reminder Settings)    
 * Enrollment & Moderation  
   * [Enrollment Settings](Enrollment Settings)  
-  * Moderation Settings
+  * [Moderation Settings](Moderation Settings) 
 * Sub-calendar  
   * SubCalendars Settings
 * SEO & Sitemap  
@@ -207,4 +207,12 @@ Version|Setting|Description
 6.1.1|My Enrollments Days After|Sets the number of days after today for which enrollments will be displayed.
 5.0.1|Select the User Fields to Display|Sets the permission level at which various user attributes are displayed in the enrolee list. Display Name allows click through to the user profile, where other information may be visible.
 6.1.1|Select Emails To Send|Allows the administrator to selectively enable the emails that are sent as part of the enrolment process.  
+
+### Moderation Settings ![Moderate](Moderate.png)  
+
+![Moderation Settings](Moderation Settings.png)  
+
+Version|Setting|Description  
+-------|-------|-----------  
+3.3.8|Moderate Event/Enrollment Changes|When enabled New or Changed events are moderated. Also enrollments to free events are moderate. Paid event enrollments are unmoderated. Moderation is accessed via the ![Moderate](Moderate.png) icon in the Icon Bar.  
 
