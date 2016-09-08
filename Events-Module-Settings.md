@@ -91,5 +91,5 @@ Version|Setting|Description
 
 ### Month View Settings ![cal-month](cal-month.png)  
 
-![Detail View Settings(1)](Detail View Settings(1).png)  
+![Month View Settings](Month View Settings.png)  
 
