@@ -5,7 +5,7 @@ This page will describe all the groups of settings. Just click on the links belo
 * General  
   * [General Settings](General Settings)  
   * [Look & Feel Settings](Look & Feel Settings)  
-  * Timezone Settings
+  * [Timezone Settings](Timezone Settings)  
 * Display  
   * Detail View Settings
   * Month View Settings
@@ -65,4 +65,9 @@ Version|Setting|Description
 5.0.1|Enable Date Navigation Controls|Displays date navigation controls at the top of the Month and Week views
 5.0.1|Icon Bar|Choose to display the Events module Icon Bar at top right, bottom middle or not at all.
 5.1.5|HTML Email|Choose whether emails are sent as HTML, Text or are auto detected by the DNN core mail send routines. Auto detection capabilities vary between different versions of DNN.
-5.2.0|First day of Week|For admins who don't want Sunday or Monday as the first day of the week, in the week and month displays, this allows the day to be specifically configured. Using Default sets it to the first day of the week in the logged on users Locale.
+5.2.0|First day of Week|For admins who don't want Sunday or Monday as the first day of the week, in the week and month displays, this allows the day to be specifically configured. Using Default sets it to the first day of the week in the logged on users Locale.  
+
+### Timezone Settings  
+
+![Timezone Settings](Timezone Settings.png)  
+
