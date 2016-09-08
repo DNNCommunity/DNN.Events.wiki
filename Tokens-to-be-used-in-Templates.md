@@ -170,4 +170,14 @@ IFNOTENROLED|Includes the text specified within the token if the logged on user 
 IFISSOCIALGROUP|Includes the text specified within the token if event is in a Social Group|[IFISSOCIALGROUP]([event:socialgrouprolename])[/IFISSOCIALGROUP]
 IFISSOCIALUSER|Includes the text specified within the token if event is in a User Profile|[IFISSOCIALUSER]([event:socialuserdisplayname])[/IFISSOCIALUSER]
 IFISFULL|Includes the text specified within the token if the event is fully booked (no vacancies left)|[IFISFULL]You cannot enroll for this event as it is fully booked.[/IFISFULL]
-IFNOTISFULL|Includes the text specified within the token if the event is not fully booked (still vacancies left)|[IFNOTISFULL]You can still enroll for this event as it is not yet fully booked.[/IFISFULL]
+IFNOTISFULL|Includes the text specified within the token if the event is not fully booked (still vacancies left)|[IFNOTISFULL]You can still enroll for this event as it is not yet fully booked.[/IFISFULL]  
+
+## Limited Use Tokens  
+
+The following tokens have specific limited uses:  
+
+Token|Description  
+-----|-----------  
+BREAK|The token [BREAK] is used within the Detail View to denote where the template should break to display the following elements which are not tokenised: **Reminder controls, Enrollment controls, List of Enrollees**  
+
+This token can only be used three times. Any text placed before the first [BREAK] appears above all three elements. Any text after the third appears below the list of Enrollees, and above the control buttons.
