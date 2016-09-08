@@ -4,7 +4,7 @@ This page will describe all the groups of settings. Just click on the links belo
 
 * General  
   * [General Settings](General Settings)  
-  * Look & Feel Settings
+  * [Look & Feel Settings](Look & Feel Settings)  
   * Timezone Settings
 * Display  
   * Detail View Settings
