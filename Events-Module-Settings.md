@@ -15,7 +15,7 @@ This page will describe all the groups of settings. Just click on the links belo
   * [Tooltip Settings](Tooltip Settings)  
   * [Image Settings](Image Settings)
 * Notification  
-  * Event Email Settings
+  * [Event Email Settings](Events Mail Settiongs)  
   * Reminder Settings  
 * Enrollment & Moderation  
   * Enrollment Settings
@@ -166,4 +166,13 @@ Version|Setting|Description
 5.0.1|Show Week View Event Image|Shows the event image against the event details.
 6.0.0|Max Thumbnail Width|Sets the maximum size of the thumbnail displayed in month and week views and displayed by the tumbnail tokens.
 6.0.0|Max Thumbnail Height|Sets the maximum size of the thumbnail displayed in month and week views and displayed by the tumbnail tokens.  
+
+### Event Mail Settings ![Email Standard](Email_Standard.png)  
+
+![Event Email Settings](Event Email Settings)  
+
+Version|Setting|Description  
+-------|-------|-----------  
+5.1.4|Send New Event Emails|Never - No new event emails are sent. Subscribers - the 'Notify Me' checkbox (false.gif true.gif) is enabled in the Iconbar and a user may subscribe to new event emails. Role - new event emails are sent to users in the specified role.
+5.1.4|Allow Email Send by Event Editor|Allows the event creator/editor to send an email to a role specified on the Edit Events view.  
 
