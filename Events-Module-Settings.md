@@ -23,7 +23,7 @@ This page will describe all the groups of settings. Just click on the links belo
 * Sub-calendar  
   * [SubCalendars Settings](SubCalendars Settings)  
 * SEO & Sitemap  
-  * SEO Settings
+  * [SEO Settings](SEO Settings)  
   * Sitemap Settings
 * RSS, iCal & Social  
   * RSS Settings
@@ -226,4 +226,17 @@ Version|Setting|Description
 3.3.8|Add Sub-Calendar Name|The sub-calendar name is added to the event name (e.g. Test Event (Sub-calendar)).
 5.0.3|Enforce View Permissions|View permissions applied to the sub-calendar are applied to any events retrieved from that sub-calendar. (i.e. if a user does not have view rights to the sub-calendar, any events from that sub-calendar will not be displayed in the master calendar.
 3.3.8|Add/Remove Sub-Calendars|Move calendars from the Available to the Selected lists to set them as a sub-calendar.  
+
+### SEO Settings  
+
+![Sidemap Settings](Sidemap Settings.png)  
+
+[Look here](http://www.dnnsoftware.com/Resources/Wiki/tabid/1409/Page/SiteMap-provider-for-the-Events-Module) for more details on this feature.  
+
+Version|Setting|Description  
+-------|-------|-----------  
+5.2.0|Enable Search Engine Sitemap|Enables sitemap for this module instance. To validate the sitemap is being populated correctly, go to Search Engine Sitemap in the Admin menu, clear the cache on that page, then click on the sitemap link at the top of the page.
+5.2.0|Sitemap Priority|Sets the priority configured in the sitemap for each event.
+5.2.0|Days Before|Sets the number of days before the current day to include in the Sitemap.
+5.2.0|Days After|Sets the number of days after the current day to include in the Sitemap.  
 
