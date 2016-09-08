@@ -21,7 +21,7 @@ This page will describe all the groups of settings. Just click on the links belo
   * [Enrollment Settings](Enrollment Settings)  
   * [Moderation Settings](Moderation Settings) 
 * Sub-calendar  
-  * SubCalendars Settings
+  * [SubCalendars Settings](SubCalendars Settings)  
 * SEO & Sitemap  
   * SEO Settings
   * Sitemap Settings
@@ -215,4 +215,15 @@ Version|Setting|Description
 Version|Setting|Description  
 -------|-------|-----------  
 3.3.8|Moderate Event/Enrollment Changes|When enabled New or Changed events are moderated. Also enrollments to free events are moderate. Paid event enrollments are unmoderated. Moderation is accessed via the ![Moderate](moderate.png) icon in the Icon Bar.  
+
+### SubCalendars Settings  
+
+![SubCalendar Settings](SubCalendars Settings.png)  
+
+Version|Setting|Description  
+-------|-------|-----------  
+3.3.8|Include Other Site Event Modules|Enables the additon of other calendars to be displayed through this calendar. Only one level of sub-calendar is supported by the module.
+3.3.8|Add Sub-Calendar Name|The sub-calendar name is added to the event name (e.g. Test Event (Sub-calendar)).
+5.0.3|Enforce View Permissions|View permissions applied to the sub-calendar are applied to any events retrieved from that sub-calendar. (i.e. if a user does not have view rights to the sub-calendar, any events from that sub-calendar will not be displayed in the master calendar.
+3.3.8|Add/Remove Sub-Calendars|Move calendars from the Available to the Selected lists to set them as a sub-calendar.  
 
