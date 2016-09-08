@@ -208,11 +208,11 @@ Version|Setting|Description
 5.0.1|Select the User Fields to Display|Sets the permission level at which various user attributes are displayed in the enrolee list. Display Name allows click through to the user profile, where other information may be visible.
 6.1.1|Select Emails To Send|Allows the administrator to selectively enable the emails that are sent as part of the enrolment process.  
 
-### Moderation Settings ![Moderate](Moderate.png)  
+### Moderation Settings ![Moderate](moderate.png)  
 
 ![Moderation Settings](Moderation Settings.png)  
 
 Version|Setting|Description  
 -------|-------|-----------  
-3.3.8|Moderate Event/Enrollment Changes|When enabled New or Changed events are moderated. Also enrollments to free events are moderate. Paid event enrollments are unmoderated. Moderation is accessed via the ![Moderate](Moderate.png) icon in the Icon Bar.  
+3.3.8|Moderate Event/Enrollment Changes|When enabled New or Changed events are moderated. Also enrollments to free events are moderate. Paid event enrollments are unmoderated. Moderation is accessed via the ![Moderate](moderate.png) icon in the Icon Bar.  
 
