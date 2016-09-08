@@ -193,7 +193,7 @@ Version|Setting|Description
 
 Version|Setting|Description  
 -------|-------|-----------  
-3.3.8|Permit Event Enrollment|Enable enrollment settings in Edit view. The ![call-enroll](call-enroll.png) Icon is enabled in the Icon Bar.
+3.3.8|Permit Event Enrollment|Enable enrollment settings in Edit view. The ![cal-enroll](call-enroll.png) Icon is enabled in the Icon Bar.
 6.0.0|Allow Paid Events|If enabled paid for events are allowed. When disabled only free events are allowed.
 6.1.1|Allow Anonymous Enrolment|If enabled users are allowed to enrol when not authenticated to the site. Essential user details will be collected as part of the enrolment.
 3.3.8|PayPal Account|The default value for the PayPal Account setting in Edit view.
