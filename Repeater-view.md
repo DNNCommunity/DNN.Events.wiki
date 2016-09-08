@@ -18,4 +18,8 @@ Alternatively you can disable *'Repeater as Table'* and the repeater will simply
 `<li style="text-align:left" [event:repeatertooltip]>[event:startdate|D]</br>`  
 `[RECURRINGEVENT][event:recurring]</br>[/RECURRINGEVENT]`  
 `[event:title] (<a href="[event:eventurl]">link</a>)</li>`  
-`<hr />`
+`<hr />`  
+
+* **Footer**  
+`</ul>`  
+`<div class="SubHead"> [event:repeaterfootertext]</div>`  
