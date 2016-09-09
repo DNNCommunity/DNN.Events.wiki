@@ -27,8 +27,8 @@ This page will describe all the groups of settings. Just click on the links belo
   * [Sitemap Settings](Sitemap Settings)  
 * RSS, iCal & Social  
   * [RSS Settings](RSS Settings)  
-  * Calendar Export Settings
-  * Social Integration Settings
+  * [Calendar Export Settings](Calendar Export Settings)  
+  * [Social Integration Settings](Social Integration Settings)  
 * Templates  
   * Template Settings  
 
@@ -280,4 +280,16 @@ Version|Setting|Description
 5.2.0|URL to append|Each event in the .ics file has a url element. Entering something in URL to append, adds it to the end of the url for the event. This can be used for supporting Google Analytics source and medium tags for instance.
 5.2.0|Enable Default Image|By default the url to the event image (if any) is added in the Attach element in the .ics file. You can specify using this option what the default image is that should be output for events without an image. This is useful for facebook synchronisation where an image on an event makes it more visible.
 5.2.0|iCal URL|In situations where you do not wish to display the iCal icon on the icon bar and cannot therefore easily identify the correct url to the module iCal feed, this shows the url. This url can be entered into the calendar synchronisation mechanisms of other calendars such as Google Calendar, Microsoft Outlook and Facebook (e.g. iCalendar to Event).  
+
+### Social Integration Settings ![Facebook](Facebook.png) 
+
+![Social Integration Settings](Social Integration Settings) 
+
+Version| Setting| Description  
+-------| -------| -----------  
+6.1.1| Social Module| When set to 'Social Group' the module will suppoprt pages controlled by the Social Group module. When set to 'User Profile' the module will support placement on User Profile pages. Note that all settings will be common across all Social Groups or User Profiles.
+6.1.2| Private User Calendar| When the module is place on the User Profile page and the Social Module setting configured to 'User Profile' then the module can be configured for the user events to be visible only to the individual user or public to anyone visiting the usersprofile. Enable this setting for the events to be private to the individual user.
+5.2.0| Facebook Admins| Any text entered in here will be added to each event display page (Month/View/List/Day/Detail view) as a fb:admins meta property in the pages header.
+5.2.0| Facebook App_ID| Any text entered in here will be added to each event display page (Month/View/List/Day/Detail view) as a fb:app_id meta property in the pages header.
+6.1.1| Enable Journal Integration| Enables the recording of activities into the DNN core Journal. Activities currently recorded are  
 
