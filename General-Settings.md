@@ -16,4 +16,4 @@ Version|Setting|Description
 5.1.4|Filter Events by Category|Filters the events displayed in the calendar by this value. If 'Enable Category Select' is ticked in 'Look & Feel Settings', then this is the initial filter and the user may change it using the category box at the top of the module. If 'Enable Category Select' is unticked then this filter is used for all events displayed.
 5.2.0|Emails From|This is the email address the majority of emails are sent from. Some items (e.g. Reminders) have specific email addresses, however where one isn't specifically set, this one will be used.  
 
-[[The Events Module Settings|The Events Module Settings]]  
+[[The Events Module Settings|Events Module Settings]]  
