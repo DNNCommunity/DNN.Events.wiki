@@ -1,5 +1,3 @@
-### SEO Settings  
-
 ![SEO Settings](SEO Settings.png)  
 
 Version|Setting|Description
