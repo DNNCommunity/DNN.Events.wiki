@@ -36,4 +36,6 @@ In actual fact the changes to the data model are quite small. I’ve removed Tim
 
 New and updated events will have the relevant event EventTimeZoneId stored in a new attribute on EventsRecurMaster.
 
-There are a lot of code changes to display the dates/times correctly, so anyone accessing any api’s may need to do code changes. In general all conversions to display timezone are done in the display logic rather than in the business logic. So a call to EventInfoHelper.GetEvents will now get a pure extract from the database with no time correction for sub-calendars in different timezones.
+There are a lot of code changes to display the dates/times correctly, so anyone accessing any api’s may need to do code changes. In general all conversions to display timezone are done in the display logic rather than in the business logic. So a call to EventInfoHelper.GetEvents will now get a pure extract from the database with no time correction for sub-calendars in different timezones.  
+
+[[Go back to: Frequently Asked Questions|Frequently Asked Questions]]
