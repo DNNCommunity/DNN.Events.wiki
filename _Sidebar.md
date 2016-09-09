@@ -21,7 +21,3 @@
   * [[Daylight Saving Time]]
   * [[The same Events on two pages]]
   * [[Install module for Development]]
-
-# Quick links
-
-[dnnsoftware.com](http://www.dnnsoftware.com)
