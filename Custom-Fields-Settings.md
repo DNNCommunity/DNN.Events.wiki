@@ -1,5 +1,3 @@
-### Custom Fields Settings  
-
 ![Custom Fields Settings](Custom Fields Settings.png)  
 
 Version|Setting|Description  
