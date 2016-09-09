@@ -249,7 +249,7 @@ Version|Setting|Description
 5.2.0|Days Before|Sets the number of days before the current day to include in the Sitemap.
 5.2.0|Days After|Sets the number of days after the current day to include in the Sitemap.  
 
-### RSS Settings ![rss](rss.png)  
+### RSS Settings ![RSS](RSS.png)  
 
 ![RSS Settings](RSS Settings.png)  
 
@@ -257,7 +257,7 @@ Version|Setting|Description
 
 Version|Setting|Description  
 -------|-------|-----------  
-5.0.1|Enable RSS|Enables the ![rss](rss.png) icon in the Icon Bar.
+5.0.1|Enable RSS|Enables the ![RSS](RSS.png) icon in the Icon Bar.
 5.0.1|Date to Use|Sets the date to be used as the Publish Date in the RSS feed. Options are - Last Updated, Creation Date or Event Date.
 5.0.1|Days to include|Specifies the number of days from today to include in the feed.
 5.0.1|Feed Title|Sets the title of the feed.
