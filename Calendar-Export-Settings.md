@@ -1,5 +1,3 @@
-### Calendar Export Settings ![iCal](iCal.png)  
-
 ![Calendar Export Settings](Calendar Export Settings.png)  
 
 Version|Setting|Description  
