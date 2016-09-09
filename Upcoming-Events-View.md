@@ -2,7 +2,7 @@ A common request is for an upcoming events view. With version 5.1.0 we have adde
 
 The following view has been created using Events 5.1.0:  
 
-![Upcoming Events](UpcomingEvents.PNG)  
+![Upcoming Events](Upcoming Events.PNG)  
 
 To cut the view to the bare minimum, I set Collapse/Expand to None, and disable Allow Print in the module settings. Then in the Events Settings (now a separate item from module settings), I set the following items:  
 
@@ -19,12 +19,14 @@ To cut the view to the bare minimum, I set Collapse/Expand to None, and disable 
 
 I then set the List View Description template as follows:  
 
-`<div style="font-size:11px;">`  
-`[event:startdate|D]</br>`  
-`[RECURRINGEVENT][event:recurring]</br>[/RECURRINGEVENT]`  
-`[event:title] (<a href="[event:eventurl]">link</a>)`  
-`</div>`
+    <div style="font-size:11px;">  
+    [event:startdate|D]</br>  
+    [RECURRINGEVENT][event:recurring]</br>[/RECURRINGEVENT]  
+    [event:title] (<a href="[event:eventurl]">link</a>)  
+    </div>
 
 I added a div around the template, only because I didn't want to go and edit my CSS, but equally I could have added some classes, and used the styles from CSS.
 
-Hopefully this is clear. Otherwise post over at the DNN Events Forum.
+Hopefully this is clear. Otherwise post over at the DNN Events Forum.  
+
+[[Go back to: Frequently Asked Questions|Frequently Asked Questions]]
