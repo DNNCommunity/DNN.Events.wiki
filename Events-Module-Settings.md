@@ -4,30 +4,30 @@ This page will describe all the groups of settings. Just click on the links belo
 
 * General  
   * [[General Settings]]  
-  * [Look & Feel Settings](Look & Feel Settings)  
-  * [Timezone Settings](Timezone Settings)  
+  * [[Look & Feel Settings]]
+  * [[Timezone Settings]]  
 * Display  
-  * [Detail View Settings](Detail View Settings)  
-  * [Month View Settings](Month View Settings)  
-  * [Week View Settings](Week View Settings)  
-  * [List View Settings](List View Settings)  
-  * [Custom Fields Settings](Custom Fields Settings)  
-  * [Tooltip Settings](Tooltip Settings)  
-  * [Image Settings](Image Settings)
+  * [[Detail View Settings]]  
+  * [[Month View Settings]] 
+  * [[Week View Settings]]
+  * [[List View Settings]] 
+  * [[Custom Fields Settings]] 
+  * [[Tooltip Settings]]
+  * [Image Settings]]
 * Notification  
-  * [Event Email Settings](Events Mail Settiongs)  
-  * [Reminder Settings](Reminder Settings)    
+  * [[Event Email Settings]] 
+  * [[Reminder Settings]]   
 * Enrollment & Moderation  
-  * [Enrollment Settings](Enrollment Settings)  
-  * [Moderation Settings](Moderation Settings) 
+  * [[Enrollment Settings]] 
+  * [[Moderation Settings]]
 * Sub-calendar  
-  * [SubCalendars Settings](SubCalendars Settings)  
+  * [[SubCalendars Settings]] 
 * SEO & Sitemap  
-  * [SEO Settings](SEO Settings)  
-  * [Sitemap Settings](Sitemap Settings)  
+  * [[SEO Settings]]
+  * [[Sitemap Settings]]  
 * RSS, iCal & Social  
-  * [RSS Settings](RSS Settings)  
-  * [Calendar Export Settings](Calendar Export Settings)  
-  * [Social Integration Settings](Social Integration Settings)  
+  * [[RSS Settings]] 
+  * [[Calendar Export Settings]]  
+  * [[Social Integration Settings]] 
 * Templates  
   * [[Template Settings]]    
