@@ -2,7 +2,7 @@ A common request is for an upcoming events view. With version 5.1.0 we have adde
 
 The following view has been created using Events 5.1.0:  
 
-![Upcoming Events](Upcoming Events.PNG)  
+![Upcoming Events](UpcomingEvents.PNG)  
 
 To cut the view to the bare minimum, I set Collapse/Expand to None, and disable Allow Print in the module settings. Then in the Events Settings (now a separate item from module settings), I set the following items:  
 
