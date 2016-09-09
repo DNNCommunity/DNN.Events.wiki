@@ -1,2 +1,3 @@
-* Sidebar
-[Link](http://www.dnnsoftware.com)
+Quick links
+
+[dnnsoftware.com](http://www.dnnsoftware.com)
