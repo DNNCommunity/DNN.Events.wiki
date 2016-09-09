@@ -1,5 +1,3 @@
-### SubCalendars Settings  
-
 ![SubCalendar Settings](SubCalendars Settings.png)  
 
 Version|Setting|Description  
