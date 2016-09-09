@@ -293,3 +293,10 @@ Version| Setting| Description
 5.2.0| Facebook App_ID| Any text entered in here will be added to each event display page (Month/View/List/Day/Detail view) as a fb:app_id meta property in the pages header.
 6.1.1| Enable Journal Integration| Enables the recording of activities into the DNN core Journal. Activities currently recorded are  
 
+### Template Settings  
+
+![Template Settings](Template Settings.png)  
+
+Version| Setting| Description  
+-------| -------| -----------  
+5.0.1| Event Template| Allows you to select the template to edit. Click 'Update Template' to update, and 'Reset Template' to reset. No need to click 'Update Settings' to save.  
