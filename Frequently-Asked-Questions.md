@@ -18,4 +18,4 @@
 [[How do I show the same Events on two pages|The same events on two pages]]  
 [[Install module for Developnent|Install module for Development]]  
 
-[Go back to: Home|Home]  
+[[Go back to: Home|Home]]  
