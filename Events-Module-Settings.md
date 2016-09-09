@@ -33,15 +33,6 @@ This page will describe all the groups of settings. Just click on the links belo
   * Template Settings  
 
 [[Go back to: The Events Module Settings|Events Module Settings]]
- 
-
-### Moderation Settings ![Moderate](moderate.png)  
-
-![Moderation Settings](Moderation Settings.png)  
-
-Version|Setting|Description  
--------|-------|-----------  
-3.3.8|Moderate Event/Enrollment Changes|When enabled New or Changed events are moderated. Also enrollments to free events are moderate. Paid event enrollments are unmoderated. Moderation is accessed via the ![Moderate](moderate.png) icon in the Icon Bar.  
 
 ### SubCalendars Settings  
 
@@ -54,6 +45,8 @@ Version|Setting|Description
 5.0.3|Enforce View Permissions|View permissions applied to the sub-calendar are applied to any events retrieved from that sub-calendar. (i.e. if a user does not have view rights to the sub-calendar, any events from that sub-calendar will not be displayed in the master calendar.
 3.3.8|Add/Remove Sub-Calendars|Move calendars from the Available to the Selected lists to set them as a sub-calendar.  
 
+[[Go back to: The Events Module Settings|Events Module Settings]]  
+
 ### SEO Settings  
 
 ![SEO Settings](SEO Settings.png)  
@@ -62,6 +55,8 @@ Version|Setting|Description
 -------|-------|-----------  
 5.2.0|Enable SEO|When enabled the page title and description of the Detail View are set using the relevant templates. Also the category and location are added to the page keyword list.
 5.2.0|Description Length|Sets the maximum length of the page description.  
+
+[[Go back to: The Events Module Settings|Events Module Settings]]  
 
 ### Sidemap Settings  
 
@@ -76,6 +71,8 @@ Version|Setting|Description
 5.2.0|Days Before|Sets the number of days before the current day to include in the Sitemap.
 5.2.0|Days After|Sets the number of days after the current day to include in the Sitemap.  
 
+[[Go back to: The Events Module Settings|Events Module Settings]]  
+
 ### RSS Settings ![rss](rss.gif)  
 
 ![RSS Settings](RSS Settings.png)  
@@ -89,6 +86,8 @@ Version|Setting|Description
 5.0.1|Days to include|Specifies the number of days from today to include in the feed.
 5.0.1|Feed Title|Sets the title of the feed.
 5.0.1|Feed Description|Sets the description of the feed.  
+
+[[Go back to: The Events Module Settings|Events Module Settings]]  
 
 ### Calendar Export Settings ![iCal](iCal.png)  
 
@@ -108,6 +107,8 @@ Version|Setting|Description
 5.2.0|Enable Default Image|By default the url to the event image (if any) is added in the Attach element in the .ics file. You can specify using this option what the default image is that should be output for events without an image. This is useful for facebook synchronisation where an image on an event makes it more visible.
 5.2.0|iCal URL|In situations where you do not wish to display the iCal icon on the icon bar and cannot therefore easily identify the correct url to the module iCal feed, this shows the url. This url can be entered into the calendar synchronisation mechanisms of other calendars such as Google Calendar, Microsoft Outlook and Facebook (e.g. iCalendar to Event).  
 
+[[Go back to: The Events Module Settings|Events Module Settings]]  
+
 ### Social Integration Settings ![Facebook](Facebook.png) 
 
 ![Social Integration Settings](Social Integration Settings.png) 
@@ -120,6 +121,8 @@ Version| Setting| Description
 5.2.0| Facebook App_ID| Any text entered in here will be added to each event display page (Month/View/List/Day/Detail view) as a fb:app_id meta property in the pages header.
 6.1.1| Enable Journal Integration| Enables the recording of activities into the DNN core Journal. Activities currently recorded are  
 
+[[Go back to: The Events Module Settings|Events Module Settings]]  
+
 ### Template Settings  
 
 ![Template Settings](Template Settings.png)  
@@ -127,3 +130,5 @@ Version| Setting| Description
 Version| Setting| Description  
 -------| -------| -----------  
 5.0.1| Event Template| Allows you to select the template to edit. Click 'Update Template' to update, and 'Reset Template' to reset. No need to click 'Update Settings' to save.  
+
+[[Go back to: The Events Module Settings|Events Module Settings]]  
