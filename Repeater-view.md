@@ -11,19 +11,21 @@ Configured to use 2 rows by 2 columns you would get a display as below. In this 
 Alternatively you can disable *'Repeater as Table'* and the repeater will simply use the html supplied in the templates. An example of updated templates is shown below. Note the use of the token**[event:repeatertoltip]** to place where the tooltip should be included:  
 
 * **Header**  
-`<div class="SubHead"> [event:repeaterheadertext]</div>`  
-`<ul><hr />`  
+    <div class="SubHead"> [event:repeaterheadertext]</div>  
+    <ul><hr />  
 
 * **Body**  
-`<li style="text-align:left" [event:repeatertooltip]>[event:startdate|D]</br>`  
-`[RECURRINGEVENT][event:recurring]</br>[/RECURRINGEVENT]`  
-`[event:title] (<a href="[event:eventurl]">link</a>)</li>`  
-`<hr />`  
+    <li style="text-align:left" [event:repeatertooltip]>[event:startdate|D]</br>  
+    [RECURRINGEVENT][event:recurring]</br>[/RECURRINGEVENT]  
+    [event:title] (<a href="[event:eventurl]">link</a>)</li>  
+    <hr />  
 
 * **Footer**  
-`</ul>`  
-`<div class="SubHead"> [event:repeaterfootertext]</div>`  
+    </ul>  
+    <div class="SubHead"> [event:repeaterfootertext]</div>  
 
 Generates a view like this:  
 
-![Flow Repeater](Flow Repeater.png)
+![Flow Repeater](Flow Repeater.png)  
+
+[[Go back to: Frequently Asked Questions|Frequently Asked Questions]]
