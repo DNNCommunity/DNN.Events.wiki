@@ -21,5 +21,3 @@ Here you will find the answers to the most common questions you may have about t
 
 * From version 5.1.0 MS Build is used to support the debug and release build processes. Look here for more details:  http://dnntcmsbuild.codeplex.com/
 * Visual Studio 2010 is required for development
-
-https://tpc.googlesyndication.com/simgad/5804094575387041032
