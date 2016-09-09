@@ -2,7 +2,8 @@
   * System Requirements  
 
 # [[Frequently Asked Questions]]
-  * [[Events Module settings]]
+  * [[Events Module settings]]  
+    * xxxx
   * [[Date Format]]
   * [[Event dates without time]]
   * [[Event details in place or not]]
