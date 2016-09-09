@@ -22,6 +22,6 @@
   * [[The same Events on two pages]]
   * [[Install module for Development]]
 
-Quick links
+# Quick links
 
 [dnnsoftware.com](http://www.dnnsoftware.com)
