@@ -1,7 +1,8 @@
 ## [[Home]]  
   * System Requirements  
 
-## [[Frequently Asked Questions]]
+[[Frequently Asked Questions]]
+## Quick links
   * [[Events Module settings]]  
   * [[Date Format]]
   * [[Event dates without time]]
