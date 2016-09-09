@@ -47,4 +47,6 @@ For security purposes there is a new setting in the Module Settings which allows
 
 Attendees are also exported in the .ics via the ATTENDEE attribute. Information exported is based on that defined in the Module Settings for visibility of enrollment data on the Details View (another new feature).
 
-Also the Priority is set according to iCal standards. So Low = 9, Medium = 5, High = 1. 
+Also the Priority is set according to iCal standards. So Low = 9, Medium = 5, High = 1.  
+
+[[Go back to: Frequently Asked Questions|Frequently Asked Questions]] 
