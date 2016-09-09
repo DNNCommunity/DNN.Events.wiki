@@ -5,7 +5,7 @@ It should be noted that this is not controlled by the Events Module. The module 
 Language detection works differently for users who are logged in or not:
 * **Not logged in** - DNN will by default check the browser language, which is often set to en-US by default. Enable Browser Language Detection can be found in the Language Settings dialogue in Admin/Languages in DNN 5.x. Other than that it will use the portal default settings set in Admin/Languages.  
 
-* **Logged in** - it uses the languages set in the users profile - User Settings/Manage Profile  
+* **Logged in** - it uses the languages set in the users profile - User Settings/Manage Profile.  
   
   
 
@@ -18,8 +18,8 @@ Language detection works differently for users who are logged in or not:
 
   2. **Configure your Site** 
   
-    * In DNN 4/5 in the Site Settings dialogue in the Admin menu, under Advanced Settings, then Other Settings, configure the default language
-    * In DNN 6 in the Admin/Language dialogue set the Site Default  
+    * In DNN 4/5 in the Site Settings dialogue in the Admin menu, under Advanced Settings, then Other Settings, configure the default language.
+    * In DNN 6 in the Admin/Language dialogue set the Site Default.  
 
   3. **Configure your Users**
 
