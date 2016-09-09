@@ -1,5 +1,3 @@
-### Template Settings  
-
 ![Template Settings](Template Settings.png)  
 
 Version| Setting| Description  
