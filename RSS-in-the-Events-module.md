@@ -21,4 +21,6 @@ You can also supply **parameters** via the URL. You can subselect by:
 * MaxNumber - Number of events  
 
 Consequently you can now use a URL such as 
-*‘…/400/DesktopModules/Events/EventRSS.aspx?mid=398&tabid=36&LocationName=Test&DaysBefore=100'* to select events occurring at the **'Test' location** in the last 100 Days.
+*‘…/400/DesktopModules/Events/EventRSS.aspx?mid=398&tabid=36&LocationName=Test&DaysBefore=100'* to select events occurring at the **'Test' location** in the last 100 Days.  
+
+[[Go back to: Frequently Asked Questions|Frequently Asked Questions]]
