@@ -32,4 +32,4 @@ This page will describe all the groups of settings. Just click on the links belo
 * Templates  
   * [[Template Settings]]    
 
-[[Go back to: FAQ|Frequently Asked Questions]]
+[[Go back to: Frequently Asked Questions|Frequently Asked Questions]]
