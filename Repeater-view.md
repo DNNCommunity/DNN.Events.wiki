@@ -11,6 +11,7 @@ Configured to use 2 rows by 2 columns you would get a display as below. In this 
 Alternatively you can disable *'Repeater as Table'* and the repeater will simply use the html supplied in the templates. An example of updated templates is shown below. Note the use of the token**[event:repeatertoltip]** to place where the tooltip should be included:  
 
 * **Header**  
+
     <div class="SubHead"> [event:repeaterheadertext]</div>  
     <ul><hr />  
 
