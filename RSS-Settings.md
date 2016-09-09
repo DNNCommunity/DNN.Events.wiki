@@ -1,5 +1,3 @@
-### RSS Settings ![rss](rss.gif)  
-
 ![RSS Settings](RSS Settings.png)  
 
 [Look here](http://www.dnnsoftware.com/Resources/Wiki/tabid/1409/Page/RSS-support-in-the-Events-Module) for more details on this feature.  
