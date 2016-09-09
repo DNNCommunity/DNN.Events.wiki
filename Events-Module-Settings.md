@@ -13,7 +13,7 @@ This page will describe all the groups of settings. Just click on the links belo
   * [[List View Settings]] 
   * [[Custom Fields Settings]] 
   * [[Tooltip Settings]]
-  * [Image Settings]]
+  * [[Image Settings]]
 * Notification  
   * [[Event Email Settings]] 
   * [[Reminder Settings]]   
