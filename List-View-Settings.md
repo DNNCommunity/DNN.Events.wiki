@@ -1,5 +1,3 @@
-### List (& Day) View Settings  
-
 ![List view settings](List View Settings.png)  
 
 Version|Setting|Description  
@@ -9,7 +7,7 @@ Version|Setting|Description
 3.3.8|Select Events by Days|Specifies the days befre and after today for which events should be shown.
 3.3.8|Select Events by Number|Specifies the number of events to display over the specified number of days after today.
 3.3.8|Events Fields to Display|Selects the columns to be displayed in List and Day views.
-5.0.1|Page Size|Sets the number of events to display per page in List View
+5.0.1|Page Size|Sets the number of events to display per page in List View.
 5.0.1|Defaut sorting|Sets whether to sort ascending of descending by default. User may change sort direction by clicking on header in List view.
 5.1.4|Default Sort Column|Sets the initial sort column for List view. User may change the sort column by clicking on the header.
 5.0.1|Collapse Recurring|Collapses recurring events within the list to a single row. It is the useful to include the Recurrence Pattern and End date as columns displayed in the list.
