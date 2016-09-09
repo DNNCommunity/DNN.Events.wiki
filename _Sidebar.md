@@ -1,5 +1,6 @@
 ## [[Home]]  
-  * System Requirements  
+Introduction
+System Requirements  
 
 [[Frequently Asked Questions]]
 ## Quick links
