@@ -30,17 +30,4 @@ This page will describe all the groups of settings. Just click on the links belo
   * [Calendar Export Settings](Calendar Export Settings)  
   * [Social Integration Settings](Social Integration Settings)  
 * Templates  
-  * Template Settings  
-
-[[Go back to: The Events Module Settings|Events Module Settings]]
-
-
-### Template Settings  
-
-![Template Settings](Template Settings.png)  
-
-Version| Setting| Description  
--------| -------| -----------  
-5.0.1| Event Template| Allows you to select the template to edit. Click 'Update Template' to update, and 'Reset Template' to reset. No need to click 'Update Settings' to save.  
-
-[[Go back to: The Events Module Settings|Events Module Settings]]  
+  * [[Template Settings]]    
