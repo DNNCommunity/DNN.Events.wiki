@@ -1,4 +1,5 @@
 [[Home]]
+[[Frequently Asked Questions]]
 
 Quick links
 
