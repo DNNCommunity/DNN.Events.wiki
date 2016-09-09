@@ -31,3 +31,5 @@ This page will describe all the groups of settings. Just click on the links belo
   * [[Social Integration Settings]] 
 * Templates  
   * [[Template Settings]]    
+
+[[Go back to: FAQ|Frequently Asked Questions]]
