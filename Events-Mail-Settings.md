@@ -1,5 +1,3 @@
-### Event Mail Settings ![Email Standard](Email_Standard.png)  
-
 ![Event Email Settings](Event Email Settings)  
 
 Version|Setting|Description  
