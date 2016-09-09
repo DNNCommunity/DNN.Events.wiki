@@ -1,5 +1,3 @@
-### Image Settings  
-
 ![Image Settings](Image Settings.png)  
 
 Version|Setting|Description  
