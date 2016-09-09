@@ -1,5 +1,3 @@
-### Moderation Settings ![Moderate](moderate.png)  
-
 ![Moderation Settings](Moderation Settings.png)  
 
 Version|Setting|Description  
