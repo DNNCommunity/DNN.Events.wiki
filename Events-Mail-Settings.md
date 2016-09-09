@@ -1,4 +1,4 @@
-![Event Email Settings](Event Email Settings)  
+![Event Mail Settings](Event Mail Settings.png)  
 
 Version|Setting|Description  
 -------|-------|-----------  
