@@ -283,7 +283,7 @@ Version|Setting|Description
 
 ### Social Integration Settings ![Facebook](Facebook.png) 
 
-![Social Integration Settings](Social Integration Settings) 
+![Social Integration Settings](Social Integration Settings.png) 
 
 Version| Setting| Description  
 -------| -------| -----------  
