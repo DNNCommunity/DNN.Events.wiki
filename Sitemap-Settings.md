@@ -1,5 +1,3 @@
-### Sitemap Settings  
-
 ![Sitemap Settings](Sitemap Settings.png)  
 
 [Look here](http://www.dnnsoftware.com/Resources/Wiki/tabid/1409/Page/SiteMap-provider-for-the-Events-Module) for more details on this feature.  
