@@ -17,6 +17,7 @@
   * [[Video Tutorials]]
   * [[Open Location URL]]
   * [[The use of Templates]]
+  * [[Tokens to be used in Templates]]
   * [[Daylight Saving Time]]
   * [[The same Events on two pages]]
   * [[Install module for Development]]
