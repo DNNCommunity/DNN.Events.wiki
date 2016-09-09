@@ -1,0 +1,19 @@
+### General Settings  
+
+![General Settings](General Settings.png)  
+
+Version|Setting|Description  
+-------|-------|-----------  
+3.3.8|Edit Time Interval|This sets the available time intervals when adding an event. The default is 30, so the times displayed in edit events will start at 00:00 and then go foward in 30 minute slots (00:30, 01:00, 01:30)
+3.3.8|Permit Recurring Events|Allows module creators to add recurring events
+5.1.4|Max Generated Occurences|Restricts the number of automatically generated instances of a recurring event - to protect against users creating many events and impacting performanmce by putting an end date long in the future.
+3.3.8|Prevent Schedule Conflict|When ticked, the module stops an event being created that overlaps with another
+5.0.1|Check for Location Conflicts|When ticked, changes the Prevent Schedule Conflict functionality to stop overlapping events at the same location. Events with no location are allowed to overlap.
+3.3.8|Enable DNN Search|Allows the core DNN search functionality to index the calendar.
+5.0.1|Owner Change Allowed|Allows event moderators to change the event owner.
+5.0.1|Delete Events Older Than|When a value is entered, events older than the specfied number of days are cancelled. When all events in a recurring series are cancelled the series is deleted. Requires the 'DNN Events' schedule item to be running.
+5.0.1|Private Calendar Message|When a message is entered, this message is displayed in place of the standard event details unless the user is the event owner or is a moderator.
+5.1.4|Filter Events by Category|Filters the events displayed in the calendar by this value. If 'Enable Category Select' is ticked in 'Look & Feel Settings', then this is the initial filter and the user may change it using the category box at the top of the module. If 'Enable Category Select' is unticked then this filter is used for all events displayed.
+5.2.0|Emails From|This is the email address the majority of emails are sent from. Some items (e.g. Reminders) have specific email addresses, however where one isn't specifically set, this one will be used.  
+
+[The Events Module Settings](The Events Module Settings)
