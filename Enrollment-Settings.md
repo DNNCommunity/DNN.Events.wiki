@@ -1,5 +1,3 @@
-### Enrollment Settings ![call-enroll](cal-enroll.png)  
-
 ![Enrollment Settings](Enrollment Settings.png)  
 
 Version|Setting|Description  
