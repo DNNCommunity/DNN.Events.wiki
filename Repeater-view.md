@@ -12,18 +12,18 @@ Alternatively you can disable *'Repeater as Table'* and the repeater will simply
 
 * **Header**  
 
-    <div class="SubHead"> [event:repeaterheadertext]</div>  
-    <ul><hr />  
+    `<div class="SubHead"> [event:repeaterheadertext]</div>`   
+    `<ul><hr />`  
 
 * **Body**  
-    <li style="text-align:left" [event:repeatertooltip]>[event:startdate|D]</br>  
-    [RECURRINGEVENT][event:recurring]</br>[/RECURRINGEVENT]  
-    [event:title] (<a href="[event:eventurl]">link</a>)</li>  
-    <hr />  
+    `<li style="text-align:left" [event:repeatertooltip]>[event:startdate|D]</br>`  
+    `[RECURRINGEVENT][event:recurring]</br>[/RECURRINGEVENT]`  
+    `[event:title] (<a href="[event:eventurl]">link</a>)</li>`  
+    `<hr />`  
 
 * **Footer**  
-    </ul>  
-    <div class="SubHead"> [event:repeaterfootertext]</div>  
+    `</ul>`  
+    `<div class="SubHead"> [event:repeaterfootertext]</div>`  
 
 Generates a view like this:  
 
