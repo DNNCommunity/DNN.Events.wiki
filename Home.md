@@ -22,5 +22,3 @@ The Events module is part of the standard core modules of DNN, the web content m
 * From version 5.1.0 MS Build is used to support the debug and release build processes. Look here for more details:  http://dnntcmsbuild.codeplex.com/
 * Visual Studio 2010 is required for development
 
-![adv](adv.png)  
-Ads by Developer Media | Ad revenue is donated.
