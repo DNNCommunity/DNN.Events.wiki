@@ -6,9 +6,9 @@ The Events module supports themes: skinning of each Events module instance by pr
 
 Events theme|Blue theme  
 ------------|----------  
-![DNNEvents2](https://raw.githubusercontent.com/wiki/DNNCommunity/DNN.Events/DNNEvents2.png)|![Event Themes2](https://raw.githubusercontent.com/wiki/DNNCommunity/DNN.Events/Event Themes2.png)    
+![DNNEvents2](https://raw.githubusercontent.com/wiki/DNNCommunity/DNN.Events/DNNEvents2.png)|![Event Themes2](https://raw.githubusercontent.com/wiki/DNNCommunity/DNN.Events/EventThemes2.png)    
 **Grey theme**|**Small theme**  
-![Event themes3](https://raw.githubusercontent.com/wiki/DNNCommunity/DNN.Events/Event themes3.png)|![Event Themes4](https://raw.githubusercontent.com/wiki/DNNCommunity/DNN.Events/Event Themes4.png)  
+![Event themes3](https://raw.githubusercontent.com/wiki/DNNCommunity/DNN.Events/EventThemes3.png)|![Event Themes4](https://raw.githubusercontent.com/wiki/DNNCommunity/DNN.Events/EventThemes4.png)  
 
 ## Custom themes
 
