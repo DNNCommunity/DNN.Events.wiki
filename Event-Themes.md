@@ -16,3 +16,11 @@ A custom theme is a specially designed Events theme in order for the modle to bl
    
 ![Custom Themes1](https://raw.githubusercontent.com/wiki/DNNCommunity/DNN.Events/Custom Themes1.png)  ![Custom Themes2](https://raw.githubusercontent.com/wiki/DNNCommunity/DNN.Events/Custom themes2.png)    
 ![?Custom Themes3](https://raw.githubusercontent.com/wiki/DNNCommunity/DNN.Events/Custom Themes3.png)  
+
+## Related pages  
+
+[Home](https://github.com/DNNCommunity/DNN.Events/blob/development/README.md)  
+[Event views](https://github.com/DNNCommunity/DNN.Events/wiki/Event-Views)  
+[Event settings](https://github.com/DNNCommunity/DNN.Events/wiki/Event-Settings)  
+[Templating Event views](https://github.com/DNNCommunity/DNN.Events/wiki/Templating-Event-Themes)  
+[Event themes](https://github.com/DNNCommunity/DNN.Events/wiki/Event-Themes)  
