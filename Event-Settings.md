@@ -4,7 +4,7 @@ Each event module have a large numer of settings that apply for that instance of
 
 General Settings|Setting groups of the module  
 ----------------|----------------------------  
-![General Settings1](https://raw.githubusercontent.com/wiki/DNNCommunity/DNN.Events/General Settings1.png)|![Setting Groups](https://raw.githubusercontent.com/wiki/DNNCommunity/DNN.Events/Setting Groups.png)   
+![General Settings1](https://raw.githubusercontent.com/wiki/DNNCommunity/DNN.Events/General%20Settings1.png)|![Setting Groups](https://raw.githubusercontent.com/wiki/DNNCommunity/DNN.Events/Setting%20Groups.png)   
 
 ## Settings for each individual event
 
@@ -12,7 +12,7 @@ Within the module, each event can have a large number of options. Some options a
 
 Event details|Event settings    
 ----------------|----------------------------  
-![Event Details](https://raw.githubusercontent.com/wiki/DNNCommunity/DNN.Events/Event Details.png)|![Event Settings](https://raw.githubusercontent.com/wiki/DNNCommunity/DNN.Events/Event Settings.png)    
+![Event Details](https://raw.githubusercontent.com/wiki/DNNCommunity/DNN.Events/Event%20Details.png)|![Event Settings](https://raw.githubusercontent.com/wiki/DNNCommunity/DNN.Events/Event%20Settings.png)    
 
 # Related pages  
 
