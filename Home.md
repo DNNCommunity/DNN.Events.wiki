@@ -9,7 +9,7 @@ Here you will find the answers to the most common questions you may have about t
 
 **FOR USE**
 
-* DNN 8.0.0 is required to support Events 6.3.0, 6.3.1
+* DNN 8.0.0 is required to support Events 6.3.0, 6.3.1, 7.0.0, 7.0.1
 * DNN 7.2.0 is required to support Events 6.2.2, 6.2.1, 6.1.5 
 * DNN 6.2.7 is required to support Events 6.1.3  
 * DNN 6.2.0 is required to support Events 6.1.1  
