@@ -1,12 +1,3 @@
-[Tokens to be used in Templates](Tokens to be used in Templates)  
-[Only available in enrolment emails](Only available in enrolment emails)  
-[Only available in List View Repeater Templates](Only available in List View Repeater Templates)  
-[Only available in Social Groups](Only available in Social Groups)  
-[Only available in User Profiles](Only available in User Profiles)  
-[Other Tokens](Other Tokens)  
-[Limited Use Tokens](Limited Use Tokens)  
-[Datetime formatting](Datetime formatting)  
-
 ## Tokens to be used in Templates
 
 Tokenname|Description  
