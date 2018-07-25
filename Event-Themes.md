@@ -12,10 +12,13 @@ Events theme|Blue theme
 
 ## Custom themes
 
-A custom theme is a specially designed Events theme in order for the modle to blend in with the skin of the site. A theme is at minimal a single .css file, but can also contain a number of images. Custom themes can be uploaded using the standard DNN file manager and selected in the settings of a module instance. Some examples of custom themes:  
+A custom theme is a specially designed Events theme in order for the model to blend in with the skin of the site. A theme is at minimal a single .css file, but can also contain a number of images. Custom themes can be uploaded using the standard DNN file manager and selected in the settings of a module instance. Some examples of custom themes:  
    
-![Custom Themes1](https://raw.githubusercontent.com/wiki/DNNCommunity/DNN.Events/Custom Themes1.png)  ![Custom Themes2](https://raw.githubusercontent.com/wiki/DNNCommunity/DNN.Events/Custom Themes2.png)    
-![Custom Themes3](https://raw.githubusercontent.com/wiki/DNNCommunity/DNN.Events/Custom Themes3.png)  
+![Custom Themes1](https://raw.githubusercontent.com/wiki/DNNCommunity/DNN.Events/Custom%20Themes1.png)
+
+![Custom Themes2](https://raw.githubusercontent.com/wiki/DNNCommunity/DNN.Events/Custom%20Themes2.png)    
+
+![Custom Themes3](https://raw.githubusercontent.com/wiki/DNNCommunity/DNN.Events/Custom%20Themes3.png)  
 
 # Related pages  
 
