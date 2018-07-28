@@ -5,7 +5,7 @@ The Events module is part of the standard core modules of DNN, the web content m
 [Frequently Asked Questions](https://github.com/DNNCommunity/DNN.Events/wiki/Frequently-Asked-Questions)  
 Here you will find the answers to the most common questions you may have about the DNN Events Module.
 
-### System requirements
+## System requirements
 
 **IN GENERAL**
 
